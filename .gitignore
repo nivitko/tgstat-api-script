@@ -1,0 +1,23 @@
+# Secrets
+config.yaml
+credentials.json
+
+# PRD and prompt (internal docs)
+PRD.md
+prompt_for_claude_code.md
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+logs/
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
